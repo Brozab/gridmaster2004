@@ -1,0 +1,9 @@
+[submodule "Engine-TS"]
+	path = Engine-TS
+	url = git@github.com:DFTMSA/Engine-TS.git
+[submodule "Content"]
+	path = Content
+	url = https://github.com/DFTMSA/Content.git
+[submodule "Client-TS"]
+	path = Client-TS
+	url = git@github.com:DFTMSA/Client-TS.git
